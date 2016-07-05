@@ -1,4 +1,3 @@
-## Objective
 I believe that people should be able to understand, learn from, and even influence the outcomes of the complex algorithms making decisions around them.
 
 My goal here is to take a step in that direction, and make a user interface into the workings of Go player algorithms that allows output as well as input during the running of algorithm
